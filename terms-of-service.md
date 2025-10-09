@@ -17,6 +17,7 @@ Welcome to Silent Guest Book ("the App"). By using this App, you agree to the fo
 - The App works entirely offline.  
 - No internet connection is required for use.  
 - Exported data (CSV/PDF) is saved only on your device.
+- Note: The App operates fully offline. However, an **internet connection is required only to view the Terms of services & privacy Policies.
 
 ---
 
